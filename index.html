@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Keep 互动测试 H5：测测你的运动卡点人格，找到更适合你的开始方式。">
+  <meta name="theme-color" content="#0b0617">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="你的运动卡点测试">
+  <meta property="og:description" content="不是你不想动，是开始太难。测测你的运动卡点人格。">
+  <meta property="og:image" content="https://staticweb.keepcdn.com/staticShow/images/appintro/android_tv1-05a4505b4b.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="你的运动卡点测试">
+  <meta name="twitter:description" content="不是你不想动，是开始太难。测测你的运动卡点人格。">
+  <meta name="twitter:image" content="https://staticweb.keepcdn.com/staticShow/images/appintro/android_tv1-05a4505b4b.png">
+  <title>你的运动卡点测试 | Keep H5</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen" aria-live="polite">
+    <div class="loading-screen__inner">
+      <img
+        class="loading-screen__logo"
+        src="https://staticweb.keepcdn.com/staticShow/images/newhome/keep_logo-8479674405.png"
+        alt="Keep 官方 logo"
+      >
+      <p class="loading-screen__eyebrow">Keep 互动测试 H5</p>
+      <h2 class="loading-screen__title">正在准备你的运动卡点测试</h2>
+      <div class="loading-screen__bar">
+        <span class="loading-screen__bar-fill" id="loadingBar"></span>
+      </div>
+      <p class="loading-screen__text" id="loadingText">正在加载测试题库与官方素材...</p>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <div class="ambient ambient--top"></div>
+    <div class="ambient ambient--bottom"></div>
+
+    <main class="phone-stage" aria-label="Keep 运动卡点测试 H5">
+      <header class="chrome">
+        <a class="brand-chip brand-chip--logo" href="https://www.gotokeep.com/" target="_blank" rel="noreferrer">
+          <img
+            class="brand-logo"
+            src="https://staticweb.keepcdn.com/staticShow/images/newhome/keep_logo-8479674405.png"
+            alt="Keep 官方 logo"
+          >
+          <span>Official</span>
+        </a>
+        <div class="step-chip"><span id="stepCurrent">01</span><span class="step-total" id="stepTotal">/07</span></div>
+      </header>
+
+      <button class="nav-back" id="navBack" type="button" aria-label="返回上一屏">返回</button>
+
+      <div class="dot-rail" id="dotRail" aria-hidden="true"></div>
+
+      <div class="screen-viewport">
+        <div class="screen-track" id="screenTrack">
+          <section class="screen screen--cover is-active" aria-labelledby="coverTitle">
+            <div class="screen-content">
+              <p class="eyebrow">互动测试 H5</p>
+              <img
+                class="cover-logo"
+                src="https://staticweb.keepcdn.com/staticShow/images/newhome/keep_logo-8479674405.png"
+                alt="Keep 官方 logo"
+              >
+              <h1 id="coverTitle">你的运动卡点测试</h1>
+              <p class="lead-copy">不是你不想动，是开始太难。</p>
+
+              <div class="hero-scene">
+                <div class="hero-glow"></div>
+                <img
+                  class="hero-banner"
+                  src="https://staticweb.keepcdn.com/staticShow/images/newhome/pic_banner_logo-fa842e9c43.png"
+                  alt="Keep 官方品牌视觉"
+                >
+                <img
+                  class="hero-shot hero-shot--phone"
+                  src="https://staticweb.keepcdn.com/staticShow/images/appintro/android_tv1-05a4505b4b.png"
+                  alt="Keep App 官方产品图"
+                >
+                <img
+                  class="hero-shot hero-shot--panel"
+                  src="https://ir.keep.com/images/about_img_en.jpg"
+                  alt="Keep 官方产品展示图"
+                >
+                <div class="hero-caption">
+                  <span>真实官方素材接入</span>
+                  <strong>Keep App + 品牌官网入口</strong>
+                </div>
+              </div>
+
+              <p class="screen-note">在 3 道题里，找到你真正卡住的那一步。</p>
+
+              <div class="action-group">
+                <button class="primary-btn pulse-btn" type="button" data-action="start">开始测试</button>
+              </div>
+
+              <p class="hint-line">测测你属于哪种开始困难型</p>
+            </div>
+          </section>
+
+          <section class="screen screen--question" aria-labelledby="questionTitle1">
+            <div class="screen-content">
+              <p class="question-meta" data-question-meta>问题 1 / 4</p>
+              <h2 id="questionTitle1" data-question-title>题目加载中</h2>
+              <p class="question-caption" data-question-caption>正在从题库中抽取问题。</p>
+              <div class="options" data-question-options></div>
+            </div>
+          </section>
+
+          <section class="screen screen--question" aria-labelledby="questionTitle2">
+            <div class="screen-content">
+              <p class="question-meta" data-question-meta>问题 2 / 4</p>
+              <h2 id="questionTitle2" data-question-title>题目加载中</h2>
+              <p class="question-caption" data-question-caption>正在从题库中抽取问题。</p>
+              <div class="options" data-question-options></div>
+            </div>
+          </section>
+
+          <section class="screen screen--question" aria-labelledby="questionTitle3">
+            <div class="screen-content">
+              <p class="question-meta" data-question-meta>问题 3 / 4</p>
+              <h2 id="questionTitle3" data-question-title>题目加载中</h2>
+              <p class="question-caption" data-question-caption>正在从题库中抽取问题。</p>
+              <div class="options" data-question-options></div>
+            </div>
+          </section>
+
+          <section class="screen screen--question" aria-labelledby="questionTitle4">
+            <div class="screen-content">
+              <p class="question-meta" data-question-meta>问题 4 / 4</p>
+              <h2 id="questionTitle4" data-question-title>题目加载中</h2>
+              <p class="question-caption" data-question-caption>正在从题库中抽取问题。</p>
+              <div class="options" data-question-options></div>
+            </div>
+          </section>
+
+          <section class="screen screen--result" aria-labelledby="resultTitle">
+            <div class="screen-content">
+              <p class="question-meta">测试结果</p>
+
+              <div class="result-card">
+                <span class="result-badge" id="resultBadge">你的运动卡点人格</span>
+                <h2 id="resultTitle">等待生成中</h2>
+                <p class="result-tagline" id="resultTagline">完成四道题后，这里会生成你的专属卡点画像。</p>
+                <p class="result-body" id="resultBody">你离真正开始，可能只差一个更轻的入口。</p>
+                <div class="score-panel">
+                  <div class="score-panel__head">
+                    <span>卡点分布</span>
+                    <strong>结果生成逻辑可视化</strong>
+                  </div>
+                  <div class="score-list" id="scoreList"></div>
+                </div>
+                <div class="result-media">
+                  <img
+                    src="https://staticweb.keepcdn.com/staticShow/images/appintro/android_tv1-05a4505b4b.png"
+                    alt="Keep App 训练界面官方产品图"
+                  >
+                </div>
+                <div class="solution-box">
+                  <span class="solution-label">适合你的开始方式</span>
+                  <strong id="resultSolution">10 分钟低门槛训练</strong>
+                </div>
+                <p class="share-line" id="shareLine">测测你属于哪种开始困难型</p>
+              </div>
+
+              <div class="action-group">
+                <button class="primary-btn" type="button" data-action="solution">看看适合我的开始方式</button>
+                <button class="secondary-btn" type="button" data-action="share">分享结果</button>
+                <button class="text-btn" type="button" data-action="restart">重新测试</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen screen--brand" aria-labelledby="brandTitle">
+            <div class="screen-content">
+              <p class="eyebrow">Keep 陪你开始</p>
+              <h2 id="brandTitle">不是你不想动，是开始太难。</h2>
+              <p class="lead-copy brand-copy">Keep，陪你开始这一下。</p>
+
+              <div class="brand-panel">
+                <div class="brand-panel-head">
+                  <img
+                    class="brand-panel-logo"
+                    src="https://staticweb.keepcdn.com/staticShow/images/newhome/keep_logo-8479674405.png"
+                    alt="Keep 官方 logo"
+                  >
+                  <a class="inline-link" href="https://www.gotokeep.com/appIntro" target="_blank" rel="noreferrer">
+                    官方 App 介绍页
+                  </a>
+                </div>
+                <p class="brand-panel-label">你的轻量开始方案</p>
+                <p class="brand-panel-value" id="brandScheme">10 分钟低门槛唤醒训练</p>
+                <div class="brand-assets">
+                  <img
+                    class="brand-visual"
+                    src="https://ir.keep.com/images/about_img_en.jpg"
+                    alt="Keep 官方产品展示图"
+                  >
+                  <div class="brand-qr-card">
+                    <img
+                      class="brand-qr"
+                      src="https://staticweb.keepcdn.com/staticShow/images/wechat-qr-429ecdac26.jpg"
+                      alt="Keep 官方二维码"
+                    >
+                    <p>扫码或点击按钮，前往 Keep 官方入口</p>
+                  </div>
+                </div>
+                <div class="feature-pills">
+                  <span>10-15 分钟</span>
+                  <span>宿舍也能练</span>
+                  <span>有人带着练</span>
+                  <span>碎片时间可完成</span>
+                </div>
+                <div class="value-grid">
+                  <article class="value-card">
+                    <strong>降低门槛</strong>
+                    <p>把“开始运动”从完整计划，变成今天就能完成的一小步。</p>
+                  </article>
+                  <article class="value-card">
+                    <strong>适配日常</strong>
+                    <p>宿舍、小空间、碎片时间也能完成训练，不必等待完美条件。</p>
+                  </article>
+                  <article class="value-card">
+                    <strong>持续陪伴</strong>
+                    <p>通过课程跟练和打卡感，把用户从“想开始”带到“愿意继续”。</p>
+                  </article>
+                </div>
+              </div>
+
+              <p class="screen-note">从今天开始，不用等状态对了。</p>
+
+              <div class="action-group">
+                <button class="primary-btn" type="button" data-action="launch">立即开启我的方案</button>
+                <button class="secondary-btn" type="button" data-action="restart">重新测试</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <p class="gesture-hint" id="gestureHint">上滑进入测试，下滑返回上一屏</p>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
